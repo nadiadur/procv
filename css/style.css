@@ -1,0 +1,310 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 1000;
+}
+
+/* Logo kiri */
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #fff;
+}
+
+/* Navbar tengah */
+.navbar1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 40px;
+}
+
+.navbar1 a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #ddd;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.navbar1 a:hover {
+  color: #fff;
+}
+
+/* ================= SECTION ================= */
+.section {
+  min-height: 100vh;
+  padding: 120px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.dark {
+  background: #000;
+  color: #fff;
+}
+
+.light {
+  background: #fff;
+  color: #000;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+  gap: 60px;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text .hello {
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  color: #fff;
+  margin: 10px 0;
+}
+
+.hero-text h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #cfcfcf;
+  margin-bottom: 20px;
+}
+
+.summary {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.contact-info p {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.contact-info strong {
+  width: 60px;
+  color: #aaa;
+}
+
+.contact-info span {
+  color: #fff;
+}
+
+.hero-image {
+  flex: 0 0 280px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* ================= EDUCATION ================= */
+.timeline li {
+  margin-bottom: 20px;
+  padding-left: 20px;
+  border-left: 3px solid #555;
+}
+
+/* ================= SKILLS ================= */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+
+.skills li {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #fff;
+  color: #000;
+}
+
+/* ================= PROJECT SECTION ================= */
+#projects {
+  min-height: 100vh;
+  padding: 80px 60px;
+  background: #fff;
+}
+
+#projects h2 {
+  text-align: left;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+/* CARD */
+.project-card {
+  width: 100%;
+  max-width: 320px;
+  background: #111;
+  color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+/* IMAGE */
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.project-card .content {
+  padding: 20px;
+  text-align: center;
+}
+
+.project-card h3 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.project-card p {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.project-card button {
+  padding: 10px 18px;
+  border: none;
+  background: #fff;
+  color: #111;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.project-card button:hover {
+  background: #ddd;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal-box {
+  background: #111;
+  color: #fff;
+  padding: 30px;
+  width: 80%;
+  max-width: 900px;
+  border-radius: 16px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+/* SLIDER */
+.slider {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.slider img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.nav {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
